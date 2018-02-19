@@ -11,7 +11,9 @@ Contras are the more complicated buildup and I don't have any proof or numbers y
 **For who could this rig be useful?**
 
 Big miners may have other priorities than a "optimized" more expensive solution. 
+
 I am keeping my rig at home. I like to have the rig silent, small, efficient and decorative. An Antminer would be unthinkable for me. 
+
 If you also have a miner at home, like the same things and noticed problems with re regular rig design, this could be for you.
 
 
