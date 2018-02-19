@@ -8,7 +8,7 @@ Placing the GPUs in this circular way should make the required space per GPU sma
 
 Contras are the more complicated buildup and I don't have any proof or numbers yet, but you are welcome to help.
 
-**For who could this rig useful?**
+**For who could this rig be useful?**
 
 Big miners may have other priorities than a "optimized" more expensive solution. 
 I am keeping my rig at home. I like to have the rig silent, small, efficient and decorative. An Antminer would be unthinkable for me. 
