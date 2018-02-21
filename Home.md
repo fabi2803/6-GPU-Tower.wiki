@@ -4,7 +4,7 @@ I'm testing at the moment a GPU mining rig design which should have some advanta
 
 ![](https://github.com/fabi2803/6-GPU-Tower/blob/master/Wood%206GPU%20%2Bfan.png)
 
-Placing the GPUs in this circular way should make the required space per GPU smaller and improve airflow (--> lower temperatures / fanspeed) since hot air likes to go up and fresh cold air can come from every direction equal for all GPUs. **One** optional "big", slow and silent spinning fan on top can suck air through the *wind tunnel*.
+Placing the GPUs in this circular way should make the required space per GPU smaller and improve airflow (--> lower temperatures / fanspeed) since hot air likes to go up and fresh cold air can come from every direction equal for every GPU.  **One** optional "big", slow and silent spinning fan on top can suck air through the *wind tunnel*.
 
 Contras could be the more complicated buildup and I don't have any proof or numbers yet for the improvements.
 
